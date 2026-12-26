@@ -24,5 +24,11 @@ struct ChallengeProgress {
         } ?? challengeTotalDays
     }
     
-    
+    var isChallengeCompleted: Bool {
+            completedCount == challengeTotalDays
+        }
+
+        func isDayCompleted(_ day: Int) -> Bool {
+            completedDays.contains(day)
+        }
 }
